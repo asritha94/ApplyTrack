@@ -225,7 +225,7 @@ Additional manual testing includes:
 - Scheduling interviews.
 - Testing form validation and error handling.
 
-## Screenshots and Demonstration
+## Screenshots
 
 Application screenshots will be available in the `docs/screenshots/` directory.
 
